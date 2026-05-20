@@ -1,0 +1,16 @@
+.player-row {
+    -fx-padding: 6 8;
+    -fx-alignment: center-left;
+}
+.card {
+    -fx-border-color: #333;
+    -fx-border-radius: 4;
+    -fx-background-color: white;
+}
+.card-bg {
+    -fx-fill: white;
+    -fx-stroke: #333;
+}
+.cards-box {
+    -fx-alignment: center-left;
+}
