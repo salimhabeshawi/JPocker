@@ -8,9 +8,9 @@ com/jpoker/model/Hand$RankType.class
 com/jpoker/game/TexasHoldem.class
 com/jpoker/ui/MainController.class
 com/jpoker/model/Card$Suit.class
-com/jpoker/model/Deck.class
 com/jpoker/model/Hand.class
+com/jpoker/model/Deck.class
 com/jpoker/ui/CardView.class
-com/jpoker/model/Player.class
 com/jpoker/model/Card$Rank.class
+com/jpoker/model/Player.class
 com/jpoker/PokerGame.class
